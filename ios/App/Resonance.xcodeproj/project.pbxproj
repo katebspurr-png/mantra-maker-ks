@@ -31,8 +31,8 @@
 		E7DEE3432FA81EF6009ABAF2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DEE3422FA81EF6009ABAF2 /* OnboardingView.swift */; };
 		E7DEE3452FA8216D009ABAF2 /* ResonanceRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DEE3442FA8216D009ABAF2 /* ResonanceRootView.swift */; };
 		E7DEE3D62FA8E171009ABAF2 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DEE3D52FA8E171009ABAF2 /* AudioManager.swift */; };
-		E7DEE3DB2FA9288E009ABAF2 /* rain.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E7DEE3DA2FA9288E009ABAF2 /* rain.mp3 */; };
-		E7DEE3DC2FA9288E009ABAF2 /* ocean.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E7DEE3D82FA9288E009ABAF2 /* ocean.mp3 */; };
+		E7DEE3DB2FA9288E009ABAF2 /* rain.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E7DEE3DA2FA9288E009ABAF2 /* rain.m4a */; };
+		E7DEE3DC2FA9288E009ABAF2 /* ocean.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E7DEE3D82FA9288E009ABAF2 /* ocean.m4a */; };
 		CA5E01012FAB0000009ABAF2 /* arnor.m4a in Resources */ = {isa = PBXBuildFile; fileRef = CA5E00012FAB0000009ABAF2 /* arnor.m4a */; };
 		CA5E01022FAB0000009ABAF2 /* evening-improvisation.m4a in Resources */ = {isa = PBXBuildFile; fileRef = CA5E00022FAB0000009ABAF2 /* evening-improvisation.m4a */; };
 		CA5E01032FAB0000009ABAF2 /* golden-hour.m4a in Resources */ = {isa = PBXBuildFile; fileRef = CA5E00032FAB0000009ABAF2 /* golden-hour.m4a */; };
@@ -41,7 +41,8 @@
 		CA5E01062FAB0000009ABAF2 /* transcendence.m4a in Resources */ = {isa = PBXBuildFile; fileRef = CA5E00062FAB0000009ABAF2 /* transcendence.m4a */; };
 		CA5E01072FAB0000009ABAF2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CA5E00072FAB0000009ABAF2 /* PrivacyInfo.xcprivacy */; };
 		CA5E01082FAB0000009ABAF2 /* MusicCreditsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5E00082FAB0000009ABAF2 /* MusicCreditsView.swift */; };
-		E7DEE3DD2FA9288E009ABAF2 /* piano.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = E7DEE3D92FA9288E009ABAF2 /* piano.mp3 */; };
+		CA5E01092FAB0000009ABAF2 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5E00092FAB0000009ABAF2 /* NotificationManager.swift */; };
+		E7DEE3DD2FA9288E009ABAF2 /* piano.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E7DEE3D92FA9288E009ABAF2 /* piano.m4a */; };
 		E7DEE3DF2FA92A0F009ABAF2 /* WPMCalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DEE3DE2FA92A0F009ABAF2 /* WPMCalibrationView.swift */; };
 		E7DEE3E12FA93218009ABAF2 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DEE3E02FA93218009ABAF2 /* HapticManager.swift */; };
 		E7DEE3E32FAA1529009ABAF2 /* ShareManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DEE3E22FAA1529009ABAF2 /* ShareManager.swift */; };
@@ -86,7 +87,7 @@
 		E7DEE3422FA81EF6009ABAF2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		E7DEE3442FA8216D009ABAF2 /* ResonanceRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResonanceRootView.swift; sourceTree = "<group>"; };
 		E7DEE3D52FA8E171009ABAF2 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
-		E7DEE3D82FA9288E009ABAF2 /* ocean.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = ocean.mp3; sourceTree = "<group>"; };
+		E7DEE3D82FA9288E009ABAF2 /* ocean.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = ocean.m4a; sourceTree = "<group>"; };
 		CA5E00012FAB0000009ABAF2 /* arnor.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = arnor.m4a; sourceTree = "<group>"; };
 		CA5E00022FAB0000009ABAF2 /* evening-improvisation.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "evening-improvisation.m4a"; sourceTree = "<group>"; };
 		CA5E00032FAB0000009ABAF2 /* golden-hour.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "golden-hour.m4a"; sourceTree = "<group>"; };
@@ -95,8 +96,9 @@
 		CA5E00062FAB0000009ABAF2 /* transcendence.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = transcendence.m4a; sourceTree = "<group>"; };
 		CA5E00072FAB0000009ABAF2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		CA5E00082FAB0000009ABAF2 /* MusicCreditsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicCreditsView.swift; sourceTree = "<group>"; };
-		E7DEE3D92FA9288E009ABAF2 /* piano.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = piano.mp3; sourceTree = "<group>"; };
-		E7DEE3DA2FA9288E009ABAF2 /* rain.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = rain.mp3; sourceTree = "<group>"; };
+		CA5E00092FAB0000009ABAF2 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		E7DEE3D92FA9288E009ABAF2 /* piano.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = piano.m4a; sourceTree = "<group>"; };
+		E7DEE3DA2FA9288E009ABAF2 /* rain.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = rain.m4a; sourceTree = "<group>"; };
 		E7DEE3DE2FA92A0F009ABAF2 /* WPMCalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WPMCalibrationView.swift; sourceTree = "<group>"; };
 		E7DEE3E02FA93218009ABAF2 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
 		E7DEE3E22FAA1529009ABAF2 /* ShareManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareManager.swift; sourceTree = "<group>"; };
@@ -153,6 +155,7 @@
 				50379B222058CBB4000EE86E /* capacitor.config.json */,
 				CA5E00072FAB0000009ABAF2 /* PrivacyInfo.xcprivacy */,
 				CA5E00082FAB0000009ABAF2 /* MusicCreditsView.swift */,
+				CA5E00092FAB0000009ABAF2 /* NotificationManager.swift */,
 				504EC3071FED79650016851F /* AppDelegate.swift */,
 				504EC30B1FED79650016851F /* Main.storyboard */,
 				504EC30E1FED79650016851F /* Assets.xcassets */,
@@ -205,9 +208,9 @@
 				CA5E00042FAB0000009ABAF2 /* moonlight.m4a */,
 				CA5E00052FAB0000009ABAF2 /* long-way-home.m4a */,
 				CA5E00062FAB0000009ABAF2 /* transcendence.m4a */,
-				E7DEE3D82FA9288E009ABAF2 /* ocean.mp3 */,
-				E7DEE3D92FA9288E009ABAF2 /* piano.mp3 */,
-				E7DEE3DA2FA9288E009ABAF2 /* rain.mp3 */,
+				E7DEE3D82FA9288E009ABAF2 /* ocean.m4a */,
+				E7DEE3D92FA9288E009ABAF2 /* piano.m4a */,
+				E7DEE3DA2FA9288E009ABAF2 /* rain.m4a */,
 			);
 			path = Sounds;
 			sourceTree = "<group>";
@@ -286,9 +289,9 @@
 				CA5E01052FAB0000009ABAF2 /* long-way-home.m4a in Resources */,
 				CA5E01062FAB0000009ABAF2 /* transcendence.m4a in Resources */,
 				CA5E01072FAB0000009ABAF2 /* PrivacyInfo.xcprivacy in Resources */,
-				E7DEE3DB2FA9288E009ABAF2 /* rain.mp3 in Resources */,
-				E7DEE3DC2FA9288E009ABAF2 /* ocean.mp3 in Resources */,
-				E7DEE3DD2FA9288E009ABAF2 /* piano.mp3 in Resources */,
+				E7DEE3DB2FA9288E009ABAF2 /* rain.m4a in Resources */,
+				E7DEE3DC2FA9288E009ABAF2 /* ocean.m4a in Resources */,
+				E7DEE3DD2FA9288E009ABAF2 /* piano.m4a in Resources */,
 				504EC30F1FED79650016851F /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -302,6 +305,7 @@
 			files = (
 				E7DEE3F12FAA1FCD009ABAF2 /* ImportRecordingsView.swift in Sources */,
 				CA5E01082FAB0000009ABAF2 /* MusicCreditsView.swift in Sources */,
+				CA5E01092FAB0000009ABAF2 /* NotificationManager.swift in Sources */,
 				E7DEE3332FA81DF6009ABAF2 /* ResonanceBreathApp.swift in Sources */,
 				E7DEE3EB2FAA1C47009ABAF2 /* MyAffirmationsView.swift in Sources */,
 				E7DEE33B2FA81E73009ABAF2 /* RecordView.swift in Sources */,

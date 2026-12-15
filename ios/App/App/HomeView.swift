@@ -9,6 +9,7 @@ struct HomeView: View {
     @State private var showingThoughtTransformer = false
     @State private var showingRecordWithSuggestion = false
     @State private var showingReflections = false
+    @AppStorage("userDisplayName") private var userDisplayName = ""
     
     var currentRecording: Recording? {
         appState.recordings.first
@@ -25,6 +26,20 @@ struct HomeView: View {
         case 12..<17: return "GOOD AFTERNOON"
         default: return "GOOD EVENING"
         }
+    }
+    
+    /// Used as the header's main line when the user hasn't set a name.
+    var greetingTitle: String {
+        let hour = Calendar.current.component(.hour, from: Date())
+        switch hour {
+        case 0..<12: return "Good morning"
+        case 12..<17: return "Good afternoon"
+        default: return "Good evening"
+        }
+    }
+    
+    private var trimmedName: String {
+        userDisplayName.trimmingCharacters(in: .whitespacesAndNewlines)
     }
     
     var body: some View {
@@ -111,14 +126,20 @@ struct HomeView: View {
     
     var stickyHeader: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(greeting)
-                .font(.custom("PlusJakartaSans-SemiBold", size: 13))
-                .foregroundColor(.resTextMuted)
-                .kerning(0.04)
-            
-            Text("Kate")
-                .font(.resDisplay)
-                .foregroundColor(.resText)
+            if trimmedName.isEmpty {
+                Text(greetingTitle)
+                    .font(.resDisplay)
+                    .foregroundColor(.resText)
+            } else {
+                Text(greeting)
+                    .font(.custom("PlusJakartaSans-SemiBold", size: 13))
+                    .foregroundColor(.resTextMuted)
+                    .kerning(0.04)
+                
+                Text(trimmedName)
+                    .font(.resDisplay)
+                    .foregroundColor(.resText)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, ResSpacing.screen)

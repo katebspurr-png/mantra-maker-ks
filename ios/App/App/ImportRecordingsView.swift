@@ -44,22 +44,22 @@ struct ImportRecordingsView: View {
                         
                         InstructionStep(
                             number: 1,
-                            text: "Connect your device to your Mac via cable or AirDrop"
+                            text: "Connect your iPhone to your Mac with a cable and open Finder"
                         )
                         
                         InstructionStep(
                             number: 2,
-                            text: "Download recordings from Supabase storage or export from web app"
+                            text: "Select your iPhone in the sidebar, open the Files tab, then expand Resonance"
                         )
                         
                         InstructionStep(
                             number: 3,
-                            text: "Use iTunes File Sharing or Finder to copy .m4a files to this app"
+                            text: "Drag your .m4a, .mp3, or .wav files into the Recordings folder"
                         )
                         
                         InstructionStep(
                             number: 4,
-                            text: "Files should be placed in the app's Documents/Recordings folder"
+                            text: "Come back here and tap Scan for New Recordings below"
                         )
                     }
                     .padding(20)
